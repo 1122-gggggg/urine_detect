@@ -1,0 +1,31 @@
+# Local WiFi creds — copy wifi_credentials.h.example to wifi_credentials.h
+# and fill in your SSID/password. The real file stays out of git.
+wifi_credentials.h
+
+# Serial-monitor dumps
+serial_log.txt
+serial_*.log
+
+# Python tooling
+tools/__pycache__/
+*.pyc
+.venv/
+
+# Misc
+*.tmp
+
+# Local development and test artifacts
+/.claude/
+/.serena/
+/.vscode/
+/CLAUDE.md
+/temp/
+/temp_*.txt
+*.bak
+/tools/.claude/
+/tools/_mon*.py
+/tools/*.jpg
+/tools/*.png
+/tools/chart.geom.json
+/tools/color_ref.pdf.h
+/*.pdf
