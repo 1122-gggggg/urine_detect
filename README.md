@@ -11,3 +11,11 @@
 `tools/` 提供影像擷取、色彩校正與試紙讀取工具。更換試紙品牌或照明時，請依實際條件重新建立參考色表。
 
 本專案為原型，僅供開發測試。
+
+## 編譯相容性
+
+已驗證 AmebaPro2 `4.1.0` 搭配 JPEGDEC `1.8.5`。若出現 `recipe.o.pattern pattern is missing`，請在 AmebaPro2 套件的 `platform.txt` 同層建立或編輯 `platform.local.txt`，加入這行後重新開啟 Arduino IDE。
+
+```text
+recipe.S.o.pattern="{compiler.path}{compiler.c.cmd}" -x assembler-with-cpp -march=armv8-m.main+dsp -mthumb -c "{source_file}" -o "{object_file}"
+```
